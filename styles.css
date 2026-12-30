@@ -367,34 +367,50 @@ textarea {
 }
 
 /* ==========================================================================
-   2. HERO (AZUL CORPORATIVO)
+   2. HERO (AZUL CORPORATIVO + BACKGROUND RETRATO À DIREITA)
    ========================================================================== */
 .hero {
-  padding: 88px 0 96px;
+  padding: 76px 0 84px;
+  min-height: 590px;
+  display: flex;
+  align-items: center;
   position: relative;
+  background-color: var(--bg-blue);
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(11, 31, 58, 0.94) 0%,
+      rgba(11, 31, 58, 0.84) 40%,
+      rgba(11, 31, 58, 0.18) 65%,
+      rgba(11, 31, 58, 0.04) 100%
+    ),
+    url('assets/hero-marllon.jpg');
+  background-size: cover;
+  background-position: right center;
+  background-repeat: no-repeat;
 }
 
 .hero-grid {
   display: block;
-  max-width: 860px;
+  max-width: 560px;
 }
 
 .hero-title {
   font-family: var(--font-display);
-  font-size: clamp(2.25rem, 4.4vw, 3.45rem);
+  font-size: clamp(1.75rem, 2.75vw, 2.38rem);
   font-weight: 800;
-  line-height: 1.1;
-  letter-spacing: -0.035em;
+  line-height: 1.18;
+  letter-spacing: -0.03em;
   color: #FFFFFF;
-  margin-bottom: 22px;
+  margin-bottom: 18px;
 }
 
 .hero-subtitle {
-  font-size: 1.12rem;
-  line-height: 1.68;
+  font-size: 0.98rem;
+  line-height: 1.65;
   color: var(--ink-on-blue-muted);
-  margin-bottom: 34px;
-  max-width: 720px;
+  margin-bottom: 26px;
+  max-width: 515px;
 }
 
 .hero-subtitle strong {
@@ -405,17 +421,17 @@ textarea {
 .hero-cta-group {
   display: flex;
   flex-wrap: wrap;
-  gap: 14px;
-  margin-bottom: 28px;
+  gap: 12px;
+  margin-bottom: 24px;
 }
 
 .hero-trust {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px 22px;
-  padding-top: 22px;
+  gap: 8px 18px;
+  padding-top: 18px;
   border-top: 1px solid var(--border-on-blue);
-  font-size: 0.86rem;
+  font-size: 0.82rem;
   color: var(--ink-on-blue-muted);
   font-weight: 500;
 }
@@ -1713,7 +1729,16 @@ textarea {
   }
 
   .hero {
-    padding: 48px 0 64px;
+    padding: 56px 0 64px;
+    min-height: auto;
+    background-image:
+      linear-gradient(
+        180deg,
+        rgba(11, 31, 58, 0.84) 0%,
+        rgba(11, 31, 58, 0.92) 100%
+      ),
+      url('assets/hero-marllon.jpg');
+    background-position: 74% top;
   }
 
   .nav-links,
