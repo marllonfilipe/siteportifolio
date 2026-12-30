@@ -775,7 +775,7 @@ textarea {
 .case-preview--image {
   padding: 0;
   overflow: hidden;
-  background-color: #0E2646;
+  background-color: var(--bg-subtle);
 }
 
 .case-preview-img {
@@ -1436,14 +1436,14 @@ textarea {
   border-radius: var(--radius-md);
   overflow: hidden;
   border: 1px solid var(--border-light);
-  background-color: #0E2646;
+  background-color: #FFFFFF;
   display: flex;
   flex-direction: column;
 }
 
 .modal-carousel-track--app .modal-slide {
   flex: 0 0 248px;
-  background-color: var(--bg-subtle);
+  background-color: #FFFFFF;
 }
 
 .modal-slide-media {
@@ -1453,13 +1453,13 @@ textarea {
   align-items: center;
   justify-content: center;
   overflow: hidden;
-  background-color: #0E2646;
+  background-color: var(--bg-subtle);
   padding: 10px;
 }
 
 .modal-carousel-track--app .modal-slide-media {
   height: 360px;
-  background-color: #0E2646;
+  background-color: var(--bg-subtle);
   padding: 12px;
 }
 
@@ -1471,6 +1471,7 @@ textarea {
   object-fit: contain;
   border-radius: 6px;
   display: block;
+  box-shadow: 0 4px 14px rgba(11, 31, 58, 0.08);
 }
 
 .modal-slide-caption {

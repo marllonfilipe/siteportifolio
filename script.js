@@ -112,6 +112,11 @@
           type: 'app',
           items: [
             {
+              label: 'Tela Inicial · Home & Parceiros',
+              src: 'assets/cases/simclube-app-0-home.jpg',
+              alt: 'Tela inicial do aplicativo Sim Clube com busca, ofertas de parceiros, empresas favoritas e consultas'
+            },
+            {
               label: 'Carteirinha Virtual & Cashback',
               src: 'assets/cases/simclube-app-1-cartao.jpg',
               alt: 'App Sim Clube exibindo saldo de cashback e carteirinha virtual de benefícios'
@@ -120,11 +125,6 @@
               label: 'Saldo & Extrato de Cashback',
               src: 'assets/cases/simclube-app-2-extrato.jpg',
               alt: 'Extrato detalhado de cashback e opção de quitar plano no app'
-            },
-            {
-              label: 'Dados da Carteirinha Virtual',
-              src: 'assets/cases/simclube-app-3-dados-cartao.jpg',
-              alt: 'Dados completos da carteirinha virtual de benefícios do cliente'
             },
             {
               label: 'Parceiros & Ofertas de Cashback',
