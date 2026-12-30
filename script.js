@@ -51,20 +51,106 @@
       stack: ['TypeScript', 'Angular', 'Firebase', 'Gestão Empresarial']
     },
     t3ck: {
-      impact: '+38% na taxa de conversão comercial',
-      title: 'Vitrine Digital & Presença Comercial',
-      pain: 'A presença digital não transmitia o real nível técnico da operação, fazendo leads chegarem desqualificados ou comparando apenas por preço.',
-      solution: 'Criação de um site vitrine ultrarrápido com narrativa comercial persuasiva, estrutura clara de soluções e caminhos diretos para diagnóstico.',
-      result: 'Posicionamento elevado de marca, aumento no volume de contatos qualificados e reuniões comerciais muito mais objetivas.',
-      stack: ['React', 'TypeScript', 'Performance Web', 'Experiência Comercial']
+      impact: 'Posicionamento Enterprise · Infraestrutura de E-commerce',
+      title: 'T3CK — Vitrine Digital & Infraestrutura Operacional',
+      liveUrl: 'https://site-t3ck.vercel.app/',
+      pain: 'A presença digital ainda não refletia a maturidade técnica da T3CK nem sua real capacidade como infraestrutura operacional de e-commerce — dificultando o posicionamento diante de clientes enterprise e grandes players do mercado.',
+      solution: 'Desenvolvimento de uma vitrine digital rápida, autoritativa e persuasiva em React e Firebase, estruturada para traduzir a infraestrutura operacional de e-commerce da T3CK, comprovar performance e escala (0% take-rate, núcleo único operacional) e conduzir decisores direto para o diagnóstico executivo.',
+      result: 'Percepção de marca elevada ao nível de grandes players do setor, posicionamento claro para operações enterprise e leads muito mais qualificados chegando ao time comercial.',
+      stack: ['React', 'Firebase'],
+      collections: [
+        {
+          id: 'gallery',
+          label: 'Telas do Site (5)',
+          type: 'crm',
+          items: [
+            {
+              label: 'Hero · Infraestrutura Operacional',
+              src: 'assets/cases/t3ck-1-hero.jpg',
+              alt: 'Hero do site T3CK apresentando o núcleo operacional de e-commerce'
+            },
+            {
+              label: 'Diagnóstico & Métricas Comprovadas',
+              src: 'assets/cases/t3ck-2-metricas.jpg',
+              alt: 'Seção de diagnóstico executivo e indicadores comprovados da infraestrutura T3CK'
+            },
+            {
+              label: 'Quem é a T3CK · Posicionamento Enterprise',
+              src: 'assets/cases/t3ck-3-posicionamento.jpg',
+              alt: 'Posicionamento da T3CK para operações de e-commerce de alto volume'
+            },
+            {
+              label: 'Manifesto T3CK',
+              src: 'assets/cases/t3ck-4-manifesto.jpg',
+              alt: 'Manifesto editorial T3CK sobre redução de complexidade operacional'
+            },
+            {
+              label: 'Arquitetura & Escala Elástica',
+              src: 'assets/cases/t3ck-5-arquitetura.jpg',
+              alt: 'Arquitetura operacional T3CK com 99.99% de disponibilidade e escala elástica'
+            }
+          ]
+        },
+        {
+          id: 'video',
+          label: 'Vídeo de Navegação',
+          type: 'video',
+          videoSrc: 'assets/cases/t3ck-nav.mp4',
+          poster: 'assets/cases/t3ck-1-hero.jpg',
+          caption: 'Navegação completa pela vitrine digital da T3CK'
+        }
+      ]
     },
     vant: {
-      impact: 'Jornada comercial acelerada',
-      title: 'Site Vitrine & Plataforma Comercial',
-      pain: 'A empresa precisava unir uma vitrine moderna à estrutura digital de atendimento para captar e conduzir clientes sem atrito.',
-      solution: 'Desenvolvimento do site vitrine e da base da plataforma comercial com interface intuitiva, carregamento rápido e foco em conversão.',
-      result: 'Maior autoridade perante clientes e parceiros, com um fluxo comercial muito mais organizado e escalável.',
-      stack: ['React', 'TypeScript', 'Firebase', 'Site Vitrine']
+      impact: 'Ecossistema Growth · Plataforma, Treinamento & Educação',
+      title: 'V4NT — Site Vitrine & Soluções Comerciais de Growth',
+      liveUrl: 'https://site-v4-nt.vercel.app/#solucoes',
+      pain: 'A marca precisava unir posicionamento moderno com uma jornada comercial sem atrito — mas sobretudo transparecer um ecossistema completo de growth, conectando soluções comerciais em plataforma, treinamento e educação empresarial.',
+      solution: 'Criação da vitrine digital em React e Firebase começando pelas soluções comerciais sob medida, apresentando a VANT Platform (inteligência comercial), IA aplicada à operação, VANT Academy (treinamento e educação para líderes e equipes) e um funil direto de diagnóstico no WhatsApp.',
+      result: 'Posicionamento sólido como referência em growth comercial, clareza na oferta entre plataforma, treinamento e educação, e jornada de conversão mais rápida para empresas B2B.',
+      stack: ['React', 'Firebase'],
+      collections: [
+        {
+          id: 'gallery',
+          label: 'Telas do Site (5)',
+          type: 'crm',
+          items: [
+            {
+              label: 'Soluções Comerciais (#solucoes)',
+              src: 'assets/cases/vant-1-solucoes.jpg',
+              alt: 'Seção Soluções do site V4NT com frentes comerciais, mentoria e IA'
+            },
+            {
+              label: 'VANT Platform · Inteligência Comercial',
+              src: 'assets/cases/vant-2-platform.jpg',
+              alt: 'Apresentação da VANT Platform com interface demonstrativa de inteligência comercial'
+            },
+            {
+              label: 'IA na Operação & Mini Experts',
+              src: 'assets/cases/vant-3-ia.jpg',
+              alt: 'Seção de inteligência artificial aplicada à operação comercial na V4NT'
+            },
+            {
+              label: 'VANT Academy · Treinamento & Educação',
+              src: 'assets/cases/vant-4-academy.jpg',
+              alt: 'Frente de LinkedIn B2B e capacitação comercial pela VANT Academy'
+            },
+            {
+              label: 'Próximo Passo · Diagnóstico Comercial',
+              src: 'assets/cases/vant-5-cta.jpg',
+              alt: 'Formulário de diagnóstico comercial integrado ao WhatsApp no site V4NT'
+            }
+          ]
+        },
+        {
+          id: 'video',
+          label: 'Vídeo de Navegação',
+          type: 'video',
+          videoSrc: 'assets/cases/vant-nav.mp4',
+          poster: 'assets/cases/vant-1-solucoes.jpg',
+          caption: 'Navegação pelo site V4NT a partir da seção Soluções'
+        }
+      ]
     },
     simclube: {
       impact: 'CRM Web + App Mobile 100% integrados',
@@ -153,29 +239,61 @@
   const modalStack = document.getElementById('modal-stack');
 
   function renderModalCollection(collection) {
-    const track = modalGallery.querySelector('#modal-carousel-track');
-    const prevBtn = modalGallery.querySelector('#modal-carousel-prev');
-    const nextBtn = modalGallery.querySelector('#modal-carousel-next');
+    const shell = modalGallery.querySelector('#modal-carousel-shell');
+    if (!shell) return;
+
+    if (collection.type === 'video') {
+      shell.innerHTML = `
+        <div class="modal-video-wrap">
+          <video
+            class="modal-video-player"
+            src="${collection.videoSrc}"
+            poster="${collection.poster || ''}"
+            controls
+            autoplay
+            muted
+            loop
+            playsinline
+          ></video>
+          <div class="modal-slide-caption">
+            <span>${collection.caption || 'Vídeo de navegação'}</span>
+            <span class="modal-slide-count">MP4</span>
+          </div>
+        </div>
+      `;
+      return;
+    }
+
+    shell.innerHTML = `
+      <button type="button" class="modal-nav-btn modal-nav-btn--prev" id="modal-carousel-prev" aria-label="Imagem anterior" disabled>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <div class="modal-carousel-track${collection.type === 'app' ? ' modal-carousel-track--app' : ''}" id="modal-carousel-track">
+        ${collection.items
+          .map(
+            (img, idx) => `
+              <figure class="modal-slide">
+                <div class="modal-slide-media">
+                  <img src="${img.src}" alt="${img.alt}" />
+                </div>
+                <figcaption class="modal-slide-caption">
+                  <span>${img.label}</span>
+                  <span class="modal-slide-count">${idx + 1} / ${collection.items.length}</span>
+                </figcaption>
+              </figure>
+            `
+          )
+          .join('')}
+      </div>
+      <button type="button" class="modal-nav-btn modal-nav-btn--next" id="modal-carousel-next" aria-label="Próxima imagem">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+    `;
+
+    const track = shell.querySelector('#modal-carousel-track');
+    const prevBtn = shell.querySelector('#modal-carousel-prev');
+    const nextBtn = shell.querySelector('#modal-carousel-next');
     if (!track || !prevBtn || !nextBtn) return;
-
-    track.className = `modal-carousel-track${collection.type === 'app' ? ' modal-carousel-track--app' : ''}`;
-    track.innerHTML = collection.items
-      .map(
-        (img, idx) => `
-          <figure class="modal-slide">
-            <div class="modal-slide-media">
-              <img src="${img.src}" alt="${img.alt}" />
-            </div>
-            <figcaption class="modal-slide-caption">
-              <span>${img.label}</span>
-              <span class="modal-slide-count">${idx + 1} / ${collection.items.length}</span>
-            </figcaption>
-          </figure>
-        `
-      )
-      .join('');
-
-    track.scrollLeft = 0;
 
     const updateNav = () => {
       const maxScroll = track.scrollWidth - track.clientWidth;
@@ -224,9 +342,12 @@
     if (modalGallery) {
       if (item.collections && item.collections.length > 0) {
         modalGallery.hidden = false;
+        const rightMeta = item.liveUrl
+          ? `<a href="${item.liveUrl}" target="_blank" rel="noopener noreferrer" class="modal-live-link">Abrir site ao vivo ↗</a>`
+          : `<span class="modal-mode-hint">Arraste ou use as setas →</span>`;
         modalGallery.innerHTML = `
           <div class="modal-mode-bar">
-            <div class="modal-mode-toggle" role="tablist" aria-label="Alternar entre CRM e App">
+            <div class="modal-mode-toggle" role="tablist" aria-label="Alternar visualização">
               ${item.collections
                 .map(
                   (col, idx) =>
@@ -234,17 +355,9 @@
                 )
                 .join('')}
             </div>
-            <span class="modal-mode-hint">Arraste ou use as setas →</span>
+            ${rightMeta}
           </div>
-          <div class="modal-carousel-shell">
-            <button type="button" class="modal-nav-btn modal-nav-btn--prev" id="modal-carousel-prev" aria-label="Imagem anterior" disabled>
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
-            </button>
-            <div class="modal-carousel-track" id="modal-carousel-track"></div>
-            <button type="button" class="modal-nav-btn modal-nav-btn--next" id="modal-carousel-next" aria-label="Próxima imagem">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
-            </button>
-          </div>
+          <div class="modal-carousel-shell" id="modal-carousel-shell"></div>
         `;
 
         renderModalCollection(item.collections[0]);

@@ -1474,6 +1474,34 @@ textarea {
   box-shadow: 0 4px 14px rgba(11, 31, 58, 0.08);
 }
 
+.modal-video-wrap {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border-light);
+  background-color: var(--bg-subtle);
+}
+
+.modal-video-player {
+  width: 100%;
+  max-height: 380px;
+  display: block;
+  background-color: #0B1F3A;
+}
+
+.modal-live-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.modal-live-link:hover {
+  text-decoration: underline;
+}
+
 .modal-slide-caption {
   padding: 10px 14px;
   background-color: var(--bg-subtle);
