@@ -1185,6 +1185,138 @@ textarea {
 }
 
 /* ==========================================================================
+   7.5. ENGENHARIA & ESCALA COM IA (CLAUDE · CODEX · ANTIGRAVITY)
+   ========================================================================== */
+.section--ai {
+  background-color: var(--bg-subtle);
+  border-top: 1px solid var(--border-light);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.ai-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin-bottom: 28px;
+}
+
+.ai-card {
+  background-color: #FFFFFF;
+  color: var(--ink-primary);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  padding: 28px 24px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+.ai-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: #BFDBFE;
+}
+
+.ai-card-top {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.ai-icon-wrap {
+  margin-bottom: 0;
+}
+
+.ai-icon-wrap--claude {
+  background-color: #FFF5F0;
+  border-color: #FBDAD0;
+}
+
+.ai-icon-wrap--codex {
+  background-color: #ECFDF5;
+  border-color: #C6F6E5;
+}
+
+.ai-icon-wrap--antigravity {
+  background-color: #EFF6FF;
+  border-color: #BFDBFE;
+}
+
+.ai-tag {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: var(--accent);
+  background-color: var(--accent-soft);
+  padding: 5px 10px;
+  border-radius: 999px;
+}
+
+.ai-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.18rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ink-primary);
+  margin-bottom: 10px;
+}
+
+.ai-card p {
+  font-size: 0.91rem;
+  line-height: 1.62;
+  color: var(--ink-secondary);
+}
+
+.ai-pillars {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.ai-pillar-item {
+  background-color: #FFFFFF;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  padding: 20px 22px;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  box-shadow: var(--shadow-sm);
+}
+
+.ai-pillar-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background-color: var(--accent-soft);
+  color: var(--accent);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.ai-pillar-item strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+  margin-bottom: 4px;
+}
+
+.ai-pillar-item p {
+  font-size: 0.87rem;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+}
+
+/* ==========================================================================
    8. COMO FUNCIONA (PROCESSO · BRANCO CORPORATIVO)
    ========================================================================== */
 .process-grid {
@@ -1912,6 +2044,10 @@ textarea {
     font-size: 0.95rem;
     margin-bottom: 22px;
   }
+
+  .ai-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (max-width: 768px) {
@@ -1944,7 +2080,8 @@ textarea {
   .services-grid,
   .cases-grid,
   .testimonials-grid,
-  .process-grid {
+  .process-grid,
+  .ai-pillars {
     grid-template-columns: 1fr;
   }
 
