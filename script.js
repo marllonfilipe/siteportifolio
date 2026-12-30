@@ -70,9 +70,9 @@
       impact: 'CRM Web + App Mobile 100% integrados',
       title: 'Sim Clube — CRM Comercial, Parceiros & App de Benefícios',
       pain: 'A operação precisava centralizar o relacionamento com clientes e dependentes, controlar acessos da equipe, cadastrar e gerir empresas parceiras e entregar um aplicativo prático para os clientes usarem seus benefícios no dia a dia.',
-      solution: 'Plataforma CRM Web completa (dashboard principal com KPIs de vendas, controle de acessos e ranking de funcionários, cadastro de parceiros, gestão de planos, cotações e notas fiscais) integrada ao Aplicativo Mobile em Flutter — onde o cliente acessa a rede de parceiros, usa seu saldo de cashback, apresenta sua carteirinha virtual de benefícios e consulta parceiros próximos para aproveitar descontos e vantagens.',
-      result: 'Relacionamento e operação comercial centralizados em tempo real, equipe de vendas mais ágil nas cotações e clientes muito mais engajados usando cashback, carteirinha digital e rede de parceiros próximos.',
-      stack: ['Flutter', 'Firebase', 'CRM Comercial', 'Cashback & Carteirinha Digital'],
+      solution: 'Plataforma CRM Web completa (dashboard principal com KPIs de vendas, controle de acessos e ranking de funcionários, cadastro de parceiros, gestão de planos, notas fiscais e módulo dedicado para fazer cotação de planos para os clientes com adicionais em tempo real) integrada ao Aplicativo Mobile em Flutter — onde o cliente acessa a rede de parceiros, usa seu saldo de cashback, apresenta sua carteirinha virtual de benefícios e consulta parceiros próximos para aproveitar descontos e vantagens.',
+      result: 'Relacionamento e operação comercial centralizados em tempo real, equipe de vendas muito mais ágil para fazer cotação de planos para os clientes e maior retenção através do cashback, da carteirinha digital e da rede de parceiros próximos.',
+      stack: ['Flutter', 'Firebase'],
       collections: [
         {
           id: 'crm',
@@ -195,6 +195,19 @@
     requestAnimationFrame(() => requestAnimationFrame(updateNav));
   }
 
+  const techIcons = {
+    Flutter:
+      '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14.314 2L4.314 12L7.392 15.078L20.47 2H14.314Z" fill="#47C5FB"/><path d="M14.314 11.23L8.93 16.615L12.008 19.693L20.47 11.23H14.314Z" fill="#47C5FB"/><path d="M12.008 19.693L14.314 22H20.47L15.086 16.615L12.008 19.693Z" fill="#00569E"/><path d="M8.93 16.615L12.008 13.537L15.086 16.615L12.008 19.693L8.93 16.615Z" fill="#00B5F8"/></svg>',
+    React:
+      '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="2.1" fill="#087EA4"/><ellipse cx="12" cy="12" rx="10" ry="4.2" stroke="#087EA4" stroke-width="1.5"/><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(60 12 12)" stroke="#087EA4" stroke-width="1.5"/><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(120 12 12)" stroke="#087EA4" stroke-width="1.5"/></svg>',
+    Angular:
+      '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2L3 5.2L4.4 17L12 21.5L19.6 17L21 5.2L12 2Z" fill="#DD0031"/><path d="M12 2V21.5L19.6 17L21 5.2L12 2Z" fill="#C3002F"/><path d="M12 5.4L7.2 16.3H9.1L10.1 13.8H13.9L14.9 16.3H16.8L12 5.4ZM13.2 12.1H10.8L12 9.1L13.2 12.1Z" fill="#FFFFFF"/></svg>',
+    TypeScript:
+      '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="3" fill="#3178C6"/><path d="M6.4 11.4H12.2V13H10.2V18.8H8.4V13H6.4V11.4ZM13.2 16.7C13.7 17.1 14.5 17.4 15.3 17.4C16.1 17.4 16.5 17.1 16.5 16.6C16.5 16.1 16.1 15.8 15 15.5C13.6 15.1 12.9 14.4 12.9 13.3C12.9 12.1 13.9 11.2 15.6 11.2C16.6 11.2 17.4 11.5 18 11.9L17.3 13.3C16.8 13 16.2 12.7 15.5 12.7C14.8 12.7 14.5 13 14.5 13.4C14.5 13.9 14.9 14.1 16 14.4C17.5 14.9 18.2 15.5 18.2 16.6C18.2 17.9 17.1 18.9 15.2 18.9C14.1 18.9 13.1 18.6 12.5 18.1L13.2 16.7Z" fill="#FFFFFF"/></svg>',
+    Firebase:
+      '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5.4 17.8L7.9 3.6C8 3 8.8 2.9 9.1 3.4L11.8 8.5L5.4 17.8Z" fill="#FFA000"/><path d="M5.4 17.8L14.9 8.7L13.2 5.6C12.9 5.1 12.2 5.1 11.9 5.6L5.4 17.8Z" fill="#F57C00"/><path d="M18.8 17.8L16.8 7.5C16.7 7 16.1 6.8 15.7 7.2L5.4 17.8L11.4 21.1C11.8 21.3 12.3 21.3 12.7 21.1L18.8 17.8Z" fill="#FFCA28"/></svg>'
+  };
+
   function openCaseModal(key) {
     const item = caseData[key];
     if (!item || !modal) return;
@@ -204,7 +217,9 @@
     modalPain.textContent = item.pain;
     modalSolution.textContent = item.solution;
     modalResult.textContent = item.result;
-    modalStack.innerHTML = item.stack.map((tech) => `<span>${tech}</span>`).join('');
+    modalStack.innerHTML = item.stack
+      .map((tech) => `<span>${techIcons[tech] || ''}${tech}</span>`)
+      .join('');
 
     if (modalGallery) {
       if (item.collections && item.collections.length > 0) {

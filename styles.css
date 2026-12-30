@@ -1596,13 +1596,23 @@ textarea {
 }
 
 .modal-stack span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
   font-family: var(--font-mono);
-  font-size: 0.76rem;
-  padding: 5px 10px;
-  border-radius: 4px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 7px 12px;
+  border-radius: 6px;
   background-color: var(--bg-subtle);
   border: 1px solid var(--border-light);
   color: var(--ink-primary);
+}
+
+.modal-stack span svg {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
 }
 
 /* Scroll Reveal */
