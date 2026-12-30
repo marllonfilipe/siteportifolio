@@ -67,12 +67,29 @@
       stack: ['React', 'TypeScript', 'Firebase', 'Site Vitrine']
     },
     simclube: {
-      impact: 'Experiência mobile 100% integrada',
-      title: 'Sim Clube — Aplicativo & Sistema Integrado',
-      pain: 'A operação precisava conectar a rotina administrativa à experiência do cliente no celular sem depender de processos manuais desconectados.',
-      solution: 'Desenvolvimento do aplicativo mobile em Flutter integrado à nuvem em tempo real, oferecendo fluidez tanto para o cliente quanto para a equipe de gestão.',
-      result: 'Maior engajamento dos clientes, redução de atrito no atendimento e operação mais ágil e centralizada.',
-      stack: ['Flutter', 'Firebase', 'App Mobile', 'Experiência do Cliente']
+      impact: 'CRM Web + App Mobile 100% integrados',
+      title: 'Sim Clube — CRM Comercial, Parceiros & App de Benefícios',
+      pain: 'A operação precisava centralizar o relacionamento com clientes e dependentes, controlar acessos de funcionários, administrar a rede de empresas parceiras e entregar uma experiência digital prática para uso de benefícios e cashback.',
+      solution: 'Desenvolvimento da Plataforma CRM Web (dashboard de vendas e indicadores, cadastro de clientes e dependentes, cotação de planos com adicionais, gestão de acessos, rede de parceiros e notas fiscais) integrada ao App Mobile em Flutter com saldo e extrato de cashback, quitação de plano, scanner QR Code e emissão do Cartão Virtual de Benefícios.',
+      result: 'Gestão comercial e de relacionamento 100% centralizada em tempo real, acelerando cotações pela equipe e elevando a retenção dos clientes através do clube de cashback e do cartão digital.',
+      stack: ['Flutter', 'Firebase', 'CRM Comercial', 'Cashback & Cartão Virtual'],
+      gallery: [
+        {
+          label: 'CRM · Dashboard & Vendas',
+          src: 'assets/cases/simclube-crm-inicio.jpg',
+          alt: 'Dashboard CRM Sim Clube com indicadores de clientes, funcionários e vendas'
+        },
+        {
+          label: 'CRM · Rede de Parceiros',
+          src: 'assets/cases/simclube-crm-parceiros.jpg',
+          alt: 'Gestão de empresas parceiras e planos no CRM Sim Clube'
+        },
+        {
+          label: 'App · Cashback & Cartão Virtual',
+          src: 'assets/cases/simclube-app-cashback.jpg',
+          alt: 'Aplicativo Sim Clube com saldo de cashback, extrato e cartão virtual de benefícios'
+        }
+      ]
     }
   };
 
@@ -80,6 +97,7 @@
   const modalCloseBtn = document.getElementById('modal-close-btn');
   const modalImpact = document.getElementById('modal-impact');
   const modalTitle = document.getElementById('modal-title');
+  const modalGallery = document.getElementById('modal-gallery');
   const modalPain = document.getElementById('modal-pain');
   const modalSolution = document.getElementById('modal-solution');
   const modalResult = document.getElementById('modal-result');
@@ -95,6 +113,41 @@
     modalSolution.textContent = item.solution;
     modalResult.textContent = item.result;
     modalStack.innerHTML = item.stack.map((tech) => `<span>${tech}</span>`).join('');
+
+    if (modalGallery) {
+      if (item.gallery && item.gallery.length > 0) {
+        modalGallery.hidden = false;
+        modalGallery.innerHTML = `
+          <div class="modal-gallery-stage">
+            <img id="modal-gallery-img" src="${item.gallery[0].src}" alt="${item.gallery[0].alt}" />
+          </div>
+          <div class="modal-gallery-tabs">
+            ${item.gallery
+              .map(
+                (img, idx) =>
+                  `<button type="button" class="modal-gallery-tab${idx === 0 ? ' is-active' : ''}" data-index="${idx}">${img.label}</button>`
+              )
+              .join('')}
+          </div>
+        `;
+        const stageImg = modalGallery.querySelector('#modal-gallery-img');
+        const tabs = modalGallery.querySelectorAll('.modal-gallery-tab');
+        tabs.forEach((tab) => {
+          tab.addEventListener('click', () => {
+            const idx = Number(tab.getAttribute('data-index'));
+            const selected = item.gallery[idx];
+            if (!selected || !stageImg) return;
+            stageImg.src = selected.src;
+            stageImg.alt = selected.alt;
+            tabs.forEach((t) => t.classList.remove('is-active'));
+            tab.classList.add('is-active');
+          });
+        });
+      } else {
+        modalGallery.hidden = true;
+        modalGallery.innerHTML = '';
+      }
+    }
 
     modal.classList.add('is-open');
     modal.setAttribute('aria-hidden', 'false');
