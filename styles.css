@@ -370,8 +370,8 @@ textarea {
    2. HERO (AZUL CORPORATIVO + BACKGROUND RETRATO À DIREITA)
    ========================================================================== */
 .hero {
-  padding: 76px 0 84px;
-  min-height: 590px;
+  padding: 72px 0 80px;
+  min-height: 580px;
   display: flex;
   align-items: center;
   position: relative;
@@ -379,10 +379,10 @@ textarea {
   background-image:
     linear-gradient(
       90deg,
-      rgba(11, 31, 58, 0.94) 0%,
-      rgba(11, 31, 58, 0.84) 40%,
-      rgba(11, 31, 58, 0.18) 65%,
-      rgba(11, 31, 58, 0.04) 100%
+      rgba(11, 31, 58, 0.96) 0%,
+      rgba(11, 31, 58, 0.88) 38%,
+      rgba(11, 31, 58, 0.14) 56%,
+      rgba(11, 31, 58, 0.02) 100%
     ),
     url('assets/hero-marllon.jpg');
   background-size: cover;
@@ -390,27 +390,38 @@ textarea {
   background-repeat: no-repeat;
 }
 
+.hero-mobile-media {
+  display: none;
+}
+
+.hero-container {
+  max-width: 1320px;
+}
+
 .hero-grid {
   display: block;
-  max-width: 560px;
+  width: 100%;
+  max-width: min(46%, 500px);
+  margin-left: 0;
+  margin-right: auto;
 }
 
 .hero-title {
   font-family: var(--font-display);
-  font-size: clamp(1.75rem, 2.75vw, 2.38rem);
+  font-size: clamp(1.65rem, 2.5vw, 2.25rem);
   font-weight: 800;
   line-height: 1.18;
   letter-spacing: -0.03em;
   color: #FFFFFF;
-  margin-bottom: 18px;
+  margin-bottom: 16px;
 }
 
 .hero-subtitle {
-  font-size: 0.98rem;
-  line-height: 1.65;
+  font-size: 0.95rem;
+  line-height: 1.64;
   color: var(--ink-on-blue-muted);
-  margin-bottom: 26px;
-  max-width: 515px;
+  margin-bottom: 24px;
+  max-width: 470px;
 }
 
 .hero-subtitle strong {
@@ -1723,22 +1734,61 @@ textarea {
   }
 }
 
+@media (max-width: 900px) {
+  .hero {
+    display: block;
+    padding: 0 0 52px;
+    min-height: auto;
+    background-image: none;
+    background-color: var(--bg-blue);
+  }
+
+  .hero-mobile-media {
+    display: block;
+    position: relative;
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+    background-color: var(--bg-blue);
+  }
+
+  .hero-mobile-media::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(11, 31, 58, 0.05) 55%, #0B1F3A 100%);
+    pointer-events: none;
+  }
+
+  .hero-mobile-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 78% 16%;
+    display: block;
+  }
+
+  .hero-grid {
+    max-width: 100%;
+    padding-top: 14px;
+  }
+
+  .hero-title {
+    font-size: clamp(1.48rem, 5.6vw, 1.85rem);
+    line-height: 1.2;
+    margin-bottom: 14px;
+  }
+
+  .hero-subtitle {
+    max-width: 100%;
+    font-size: 0.93rem;
+    margin-bottom: 22px;
+  }
+}
+
 @media (max-width: 768px) {
   .section {
     padding: 68px 0;
-  }
-
-  .hero {
-    padding: 56px 0 64px;
-    min-height: auto;
-    background-image:
-      linear-gradient(
-        180deg,
-        rgba(11, 31, 58, 0.84) 0%,
-        rgba(11, 31, 58, 0.92) 100%
-      ),
-      url('assets/hero-marllon.jpg');
-    background-position: 74% top;
   }
 
   .nav-links,
