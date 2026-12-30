@@ -688,7 +688,7 @@ textarea {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  height: 54px;
+  height: 68px;
   opacity: 0.88;
   transition: opacity var(--transition), transform var(--transition);
   user-select: none;
@@ -703,12 +703,16 @@ textarea {
 .brand-logo-img {
   height: 36px;
   width: auto;
-  max-width: 170px;
+  max-width: 175px;
   object-fit: contain;
 }
 
+.brand-logo-img--vant {
+  height: 48px;
+}
+
 .brand-logo-img--square {
-  height: 52px;
+  height: 68px;
 }
 
 .brand-logo-img--compact {
@@ -835,22 +839,26 @@ textarea {
 }
 
 .case-brand-logo {
-  height: 34px;
+  height: 52px;
   display: flex;
   align-items: center;
   margin-bottom: 14px;
 }
 
 .case-brand-img {
-  max-height: 28px;
+  max-height: 30px;
   width: auto;
-  max-width: 150px;
+  max-width: 165px;
   object-fit: contain;
   display: block;
 }
 
+.case-brand-img--vant {
+  max-height: 44px;
+}
+
 .case-brand-img--square {
-  max-height: 40px;
+  max-height: 56px;
 }
 
 .case-tag {
