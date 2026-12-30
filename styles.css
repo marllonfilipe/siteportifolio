@@ -1361,54 +1361,172 @@ textarea {
 }
 
 .modal-gallery {
-  margin: 18px 0 22px;
+  margin: 18px 0 24px;
 }
 
-.modal-gallery-stage {
-  border-radius: var(--radius-md);
-  overflow: hidden;
-  border: 1px solid var(--border-light);
-  background-color: var(--bg-subtle);
-  margin-bottom: 12px;
-}
-
-.modal-gallery-stage img {
-  width: 100%;
-  height: auto;
-  max-height: 340px;
-  object-fit: contain;
-  display: block;
-  margin: 0 auto;
-  background-color: #0E2646;
-}
-
-.modal-gallery-tabs {
+.modal-mode-bar {
   display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
   flex-wrap: wrap;
-  gap: 8px;
 }
 
-.modal-gallery-tab {
-  border: 1px solid var(--border-strong);
+.modal-mode-toggle {
+  display: inline-flex;
   background-color: var(--bg-subtle);
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  padding: 4px;
+  gap: 4px;
+}
+
+.modal-mode-btn {
+  border: none;
+  background: transparent;
   color: var(--ink-secondary);
-  font-size: 0.8rem;
+  font-family: var(--font-display);
+  font-size: 0.84rem;
   font-weight: 600;
-  padding: 7px 12px;
+  padding: 8px 16px;
   border-radius: 6px;
   cursor: pointer;
-  transition: background-color var(--transition), color var(--transition), border-color var(--transition);
+  transition: background-color var(--transition), color var(--transition), box-shadow var(--transition);
 }
 
-.modal-gallery-tab:hover {
-  border-color: var(--accent);
+.modal-mode-btn:hover {
   color: var(--ink-primary);
 }
 
-.modal-gallery-tab.is-active {
+.modal-mode-btn.is-active {
   background-color: var(--accent);
-  border-color: var(--accent);
   color: #FFFFFF;
+  box-shadow: 0 2px 8px rgba(29, 78, 216, 0.25);
+}
+
+.modal-mode-hint {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--ink-muted);
+}
+
+.modal-carousel-shell {
+  position: relative;
+}
+
+.modal-carousel-track {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  padding: 4px 2px 6px;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.modal-carousel-track::-webkit-scrollbar {
+  display: none;
+}
+
+.modal-slide {
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border-light);
+  background-color: #0E2646;
+  display: flex;
+  flex-direction: column;
+}
+
+.modal-carousel-track--app .modal-slide {
+  flex: 0 0 248px;
+  background-color: var(--bg-subtle);
+}
+
+.modal-slide-media {
+  width: 100%;
+  height: 320px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background-color: #0E2646;
+  padding: 10px;
+}
+
+.modal-carousel-track--app .modal-slide-media {
+  height: 360px;
+  background-color: #0E2646;
+  padding: 12px;
+}
+
+.modal-slide-media img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 6px;
+  display: block;
+}
+
+.modal-slide-caption {
+  padding: 10px 14px;
+  background-color: var(--bg-subtle);
+  border-top: 1px solid var(--border-light);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+
+.modal-slide-count {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+
+.modal-nav-btn {
+  position: absolute;
+  top: 46%;
+  transform: translateY(-50%);
+  z-index: 6;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 2px solid #FFFFFF;
+  background-color: var(--accent);
+  color: #FFFFFF;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(7, 20, 38, 0.35);
+  transition: background-color var(--transition), transform var(--transition), opacity var(--transition);
+}
+
+.modal-nav-btn--prev {
+  left: 10px;
+}
+
+.modal-nav-btn--next {
+  right: 10px;
+}
+
+.modal-nav-btn:hover:not(:disabled) {
+  background-color: var(--accent-hover);
+  transform: translateY(-50%) scale(1.06);
+}
+
+.modal-nav-btn:disabled {
+  opacity: 0;
+  pointer-events: none;
 }
 
 .modal-close {

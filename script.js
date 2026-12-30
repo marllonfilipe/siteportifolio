@@ -69,25 +69,74 @@
     simclube: {
       impact: 'CRM Web + App Mobile 100% integrados',
       title: 'Sim Clube — CRM Comercial, Parceiros & App de Benefícios',
-      pain: 'A operação precisava centralizar o relacionamento com clientes e dependentes, controlar acessos de funcionários, administrar a rede de empresas parceiras e entregar uma experiência digital prática para uso de benefícios e cashback.',
-      solution: 'Desenvolvimento da Plataforma CRM Web (dashboard de vendas e indicadores, cadastro de clientes e dependentes, cotação de planos com adicionais, gestão de acessos, rede de parceiros e notas fiscais) integrada ao App Mobile em Flutter com saldo e extrato de cashback, quitação de plano, scanner QR Code e emissão do Cartão Virtual de Benefícios.',
-      result: 'Gestão comercial e de relacionamento 100% centralizada em tempo real, acelerando cotações pela equipe e elevando a retenção dos clientes através do clube de cashback e do cartão digital.',
-      stack: ['Flutter', 'Firebase', 'CRM Comercial', 'Cashback & Cartão Virtual'],
-      gallery: [
+      pain: 'A operação precisava centralizar o relacionamento com clientes e dependentes, controlar acessos da equipe, cadastrar e gerir empresas parceiras e entregar um aplicativo prático para os clientes usarem seus benefícios no dia a dia.',
+      solution: 'Plataforma CRM Web completa (dashboard principal com KPIs de vendas, controle de acessos e ranking de funcionários, cadastro de parceiros, gestão de planos, cotações e notas fiscais) integrada ao Aplicativo Mobile em Flutter — onde o cliente acessa a rede de parceiros, usa seu saldo de cashback, apresenta sua carteirinha virtual de benefícios e consulta parceiros próximos para aproveitar descontos e vantagens.',
+      result: 'Relacionamento e operação comercial centralizados em tempo real, equipe de vendas mais ágil nas cotações e clientes muito mais engajados usando cashback, carteirinha digital e rede de parceiros próximos.',
+      stack: ['Flutter', 'Firebase', 'CRM Comercial', 'Cashback & Carteirinha Digital'],
+      collections: [
         {
-          label: 'CRM · Dashboard & Vendas',
-          src: 'assets/cases/simclube-crm-inicio.jpg',
-          alt: 'Dashboard CRM Sim Clube com indicadores de clientes, funcionários e vendas'
+          id: 'crm',
+          label: 'CRM Web (5 telas)',
+          type: 'crm',
+          items: [
+            {
+              label: 'Dashboard Principal & KPIs',
+              src: 'assets/cases/simclube-crm-1-inicio.jpg',
+              alt: 'Tela inicial do CRM Sim Clube com indicadores de clientes, funcionários e vendas'
+            },
+            {
+              label: 'Funcionários & Ranking de Vendas',
+              src: 'assets/cases/simclube-crm-2-funcionarios.jpg',
+              alt: 'Controle de acessos de funcionários, gráfico de vendas aprovadas e ranking'
+            },
+            {
+              label: 'Cadastro & Rede de Parceiros',
+              src: 'assets/cases/simclube-crm-3-parceiros.jpg',
+              alt: 'Gestão de empresas parceiras, planos e status no CRM Sim Clube'
+            },
+            {
+              label: 'Gestão de Planos & Benefícios',
+              src: 'assets/cases/simclube-crm-4-planos.jpg',
+              alt: 'Configuração de planos Sim Flex, Sim Plus, Sim Master e Sim Premium'
+            },
+            {
+              label: 'Cotação Comercial de Planos',
+              src: 'assets/cases/simclube-crm-5-cotacao.jpg',
+              alt: 'Simulador de cotação de plano com adicionais em tempo real'
+            }
+          ]
         },
         {
-          label: 'CRM · Rede de Parceiros',
-          src: 'assets/cases/simclube-crm-parceiros.jpg',
-          alt: 'Gestão de empresas parceiras e planos no CRM Sim Clube'
-        },
-        {
-          label: 'App · Cashback & Cartão Virtual',
-          src: 'assets/cases/simclube-app-cashback.jpg',
-          alt: 'Aplicativo Sim Clube com saldo de cashback, extrato e cartão virtual de benefícios'
+          id: 'app',
+          label: 'App Mobile (5 telas)',
+          type: 'app',
+          items: [
+            {
+              label: 'Carteirinha Virtual & Cashback',
+              src: 'assets/cases/simclube-app-1-cartao.jpg',
+              alt: 'App Sim Clube exibindo saldo de cashback e carteirinha virtual de benefícios'
+            },
+            {
+              label: 'Saldo & Extrato de Cashback',
+              src: 'assets/cases/simclube-app-2-extrato.jpg',
+              alt: 'Extrato detalhado de cashback e opção de quitar plano no app'
+            },
+            {
+              label: 'Dados da Carteirinha Virtual',
+              src: 'assets/cases/simclube-app-3-dados-cartao.jpg',
+              alt: 'Dados completos da carteirinha virtual de benefícios do cliente'
+            },
+            {
+              label: 'Parceiros & Ofertas de Cashback',
+              src: 'assets/cases/simclube-app-4-parceiros.jpg',
+              alt: 'Tela de parceiros, categorias e ofertas com cashback no app'
+            },
+            {
+              label: 'Consultar Parceiros Próximos',
+              src: 'assets/cases/simclube-app-5-saude.jpg',
+              alt: 'Lista de parceiros por categoria para consultar e usar os benefícios'
+            }
+          ]
         }
       ]
     }
@@ -103,6 +152,49 @@
   const modalResult = document.getElementById('modal-result');
   const modalStack = document.getElementById('modal-stack');
 
+  function renderModalCollection(collection) {
+    const track = modalGallery.querySelector('#modal-carousel-track');
+    const prevBtn = modalGallery.querySelector('#modal-carousel-prev');
+    const nextBtn = modalGallery.querySelector('#modal-carousel-next');
+    if (!track || !prevBtn || !nextBtn) return;
+
+    track.className = `modal-carousel-track${collection.type === 'app' ? ' modal-carousel-track--app' : ''}`;
+    track.innerHTML = collection.items
+      .map(
+        (img, idx) => `
+          <figure class="modal-slide">
+            <div class="modal-slide-media">
+              <img src="${img.src}" alt="${img.alt}" />
+            </div>
+            <figcaption class="modal-slide-caption">
+              <span>${img.label}</span>
+              <span class="modal-slide-count">${idx + 1} / ${collection.items.length}</span>
+            </figcaption>
+          </figure>
+        `
+      )
+      .join('');
+
+    track.scrollLeft = 0;
+
+    const updateNav = () => {
+      const maxScroll = track.scrollWidth - track.clientWidth;
+      prevBtn.disabled = track.scrollLeft <= 2;
+      nextBtn.disabled = track.scrollLeft >= maxScroll - 2;
+    };
+
+    prevBtn.onclick = () => {
+      const step = collection.type === 'app' ? 264 : track.clientWidth + 16;
+      track.scrollBy({ left: -step, behavior: 'smooth' });
+    };
+    nextBtn.onclick = () => {
+      const step = collection.type === 'app' ? 264 : track.clientWidth + 16;
+      track.scrollBy({ left: step, behavior: 'smooth' });
+    };
+    track.onscroll = updateNav;
+    requestAnimationFrame(() => requestAnimationFrame(updateNav));
+  }
+
   function openCaseModal(key) {
     const item = caseData[key];
     if (!item || !modal) return;
@@ -115,32 +207,46 @@
     modalStack.innerHTML = item.stack.map((tech) => `<span>${tech}</span>`).join('');
 
     if (modalGallery) {
-      if (item.gallery && item.gallery.length > 0) {
+      if (item.collections && item.collections.length > 0) {
         modalGallery.hidden = false;
         modalGallery.innerHTML = `
-          <div class="modal-gallery-stage">
-            <img id="modal-gallery-img" src="${item.gallery[0].src}" alt="${item.gallery[0].alt}" />
+          <div class="modal-mode-bar">
+            <div class="modal-mode-toggle" role="tablist" aria-label="Alternar entre CRM e App">
+              ${item.collections
+                .map(
+                  (col, idx) =>
+                    `<button type="button" class="modal-mode-btn${idx === 0 ? ' is-active' : ''}" data-col="${col.id}" role="tab" aria-selected="${idx === 0}">${col.label}</button>`
+                )
+                .join('')}
+            </div>
+            <span class="modal-mode-hint">Arraste ou use as setas →</span>
           </div>
-          <div class="modal-gallery-tabs">
-            ${item.gallery
-              .map(
-                (img, idx) =>
-                  `<button type="button" class="modal-gallery-tab${idx === 0 ? ' is-active' : ''}" data-index="${idx}">${img.label}</button>`
-              )
-              .join('')}
+          <div class="modal-carousel-shell">
+            <button type="button" class="modal-nav-btn modal-nav-btn--prev" id="modal-carousel-prev" aria-label="Imagem anterior" disabled>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <div class="modal-carousel-track" id="modal-carousel-track"></div>
+            <button type="button" class="modal-nav-btn modal-nav-btn--next" id="modal-carousel-next" aria-label="Próxima imagem">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
           </div>
         `;
-        const stageImg = modalGallery.querySelector('#modal-gallery-img');
-        const tabs = modalGallery.querySelectorAll('.modal-gallery-tab');
-        tabs.forEach((tab) => {
-          tab.addEventListener('click', () => {
-            const idx = Number(tab.getAttribute('data-index'));
-            const selected = item.gallery[idx];
-            if (!selected || !stageImg) return;
-            stageImg.src = selected.src;
-            stageImg.alt = selected.alt;
-            tabs.forEach((t) => t.classList.remove('is-active'));
-            tab.classList.add('is-active');
+
+        renderModalCollection(item.collections[0]);
+
+        const modeBtns = modalGallery.querySelectorAll('.modal-mode-btn');
+        modeBtns.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const colId = btn.getAttribute('data-col');
+            const selected = item.collections.find((c) => c.id === colId);
+            if (!selected) return;
+            modeBtns.forEach((b) => {
+              b.classList.remove('is-active');
+              b.setAttribute('aria-selected', 'false');
+            });
+            btn.classList.add('is-active');
+            btn.setAttribute('aria-selected', 'true');
+            renderModalCollection(selected);
           });
         });
       } else {
