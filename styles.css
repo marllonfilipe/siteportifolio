@@ -1223,7 +1223,78 @@ textarea {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 56px;
-  align-items: start;
+  align-items: center;
+}
+
+/* Floating Animated WhatsApp CTA */
+.wa-float-btn {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 150;
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  padding: 13px 20px 13px 16px;
+  border-radius: 999px;
+  background-color: #16A34A;
+  color: #FFFFFF;
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  box-shadow: 0 12px 30px rgba(22, 163, 74, 0.38), 0 2px 8px rgba(13, 59, 122, 0.22);
+  border: 2px solid rgba(255, 255, 255, 0.92);
+  transition: transform var(--transition), background-color var(--transition), box-shadow var(--transition);
+  animation: wa-float-bob 3.2s ease-in-out infinite;
+}
+
+.wa-float-btn::before {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  border-radius: 999px;
+  border: 2px solid rgba(22, 163, 74, 0.55);
+  animation: wa-pulse-ring 2.4s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+  pointer-events: none;
+}
+
+.wa-float-btn:hover {
+  background-color: #15803D;
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 16px 36px rgba(22, 163, 74, 0.48), 0 4px 12px rgba(13, 59, 122, 0.25);
+  animation-play-state: paused;
+}
+
+.wa-float-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+@keyframes wa-pulse-ring {
+  0% {
+    transform: scale(1);
+    opacity: 0.75;
+  }
+  75% {
+    transform: scale(1.08, 1.32);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.08, 1.32);
+    opacity: 0;
+  }
+}
+
+@keyframes wa-float-bob {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
 }
 
 .contact-direct-card {
@@ -1841,5 +1912,13 @@ textarea {
   .marquee-group {
     gap: 44px;
     padding-right: 44px;
+  }
+
+  .wa-float-btn {
+    right: 14px;
+    bottom: 14px;
+    padding: 11px 16px 11px 13px;
+    font-size: 0.82rem;
+    gap: 8px;
   }
 }
