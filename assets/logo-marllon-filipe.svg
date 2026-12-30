@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 268 48" fill="none" role="img" aria-label="Marllon Filipe">
+  <defs>
+    <linearGradient id="mf-bg" x1="0" y1="0" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1F3A" />
+      <stop offset="100%" stop-color="#163866" />
+    </linearGradient>
+    <linearGradient id="mf-accent" x1="22" y1="10" x2="36" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA" />
+      <stop offset="100%" stop-color="#2563EB" />
+    </linearGradient>
+  </defs>
+
+  <!-- Monogram Mark -->
+  <rect x="2" y="2" width="44" height="44" rx="10" fill="url(#mf-bg)" />
+  <!-- Geometric M -->
+  <path d="M11 33V15H14.8L20.5 24.4L26.2 15H30V33H26.4V21.5L21.5 29.4H19.5L14.6 21.5V33H11Z" fill="#FFFFFF" />
+  <!-- Stylized F Accent Bar -->
+  <path d="M31.5 15H38V18.3H31.5V15Z" fill="url(#mf-accent)" />
+  <path d="M31.5 21.8H36.6V25H31.5V21.8Z" fill="#60A5FA" />
+  <rect x="31.5" y="28.6" width="3.4" height="4.4" rx="1" fill="#3B82F6" />
+
+  <!-- Stylized Wordmark -->
+  <text x="58" y="26" fill="#0B1F3A" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="800" letter-spacing="-0.03em">MARLLON</text>
+  <text x="151" y="26" fill="#1D4ED8" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="600" letter-spacing="-0.02em">FILIPE</text>
+  <text x="59" y="39" fill="#64748B" font-family="'JetBrains Mono', monospace" font-size="8.2" font-weight="500" letter-spacing="0.14em">SOLUÇÕES E PROJETOS</text>
+</svg>

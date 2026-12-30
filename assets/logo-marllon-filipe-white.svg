@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 268 48" fill="none" role="img" aria-label="Marllon Filipe — Soluções e Projetos">
+  <defs>
+    <linearGradient id="mf-bg-dark" x1="0" y1="0" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#122C4F" />
+      <stop offset="100%" stop-color="#1D4ED8" />
+    </linearGradient>
+    <linearGradient id="mf-accent-dark" x1="22" y1="10" x2="36" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#93C5FD" />
+      <stop offset="100%" stop-color="#60A5FA" />
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="44" height="44" rx="10" fill="url(#mf-bg-dark)" stroke="rgba(255,255,255,0.22)" stroke-width="1.2" />
+  <path d="M11 33V15H14.8L20.5 24.4L26.2 15H30V33H26.4V21.5L21.5 29.4H19.5L14.6 21.5V33H11Z" fill="#FFFFFF" />
+  <path d="M31.5 15H38V18.3H31.5V15Z" fill="url(#mf-accent-dark)" />
+  <path d="M31.5 21.8H36.6V25H31.5V21.8Z" fill="#93C5FD" />
+  <rect x="31.5" y="28.6" width="3.4" height="4.4" rx="1" fill="#60A5FA" />
+
+  <text x="58" y="26" fill="#FFFFFF" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="800" letter-spacing="-0.03em">MARLLON</text>
+  <text x="151" y="26" fill="#60A5FA" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="600" letter-spacing="-0.02em">FILIPE</text>
+  <text x="59" y="39" fill="#94A3B8" font-family="'JetBrains Mono', monospace" font-size="8.2" font-weight="500" letter-spacing="0.14em">SOLUÇÕES E PROJETOS</text>
+</svg>
