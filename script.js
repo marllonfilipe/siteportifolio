@@ -42,13 +42,105 @@
      Interactive Case Study Modal
      -------------------------------------------------------------------------- */
   const caseData = {
-    dm2: {
-      impact: '4h/dia economizadas pela gestão',
-      title: 'DM2 — Plataforma de Gestão & DRE para Franquias',
-      pain: 'O fechamento financeiro e operacional dependia de planilhas manuais espalhadas entre unidades, gerando atraso nas decisões e falta de clareza sobre a margem real.',
-      solution: 'Desenvolvimento de uma aplicação web corporativa sob medida para consolidação de DRE, acompanhamento de indicadores e controle gerencial com acesso em tempo real.',
-      result: 'Eliminação de retrabalho manual, visão imediata dos números pela diretoria e muito mais previsibilidade para orientar franqueados.',
-      stack: ['TypeScript', 'Angular', 'Firebase', 'Gestão Empresarial']
+    dm2game: {
+      impact: 'Gestão de Franquias Gamificada · Matriz & Unidades',
+      title: 'Doutor DM2 — Auto Gestão Gamificado',
+      pain: 'A franqueadora precisava medir o desempenho real das unidades, consolidar relatórios operacionais e acompanhar o nível de maturidade dos gestores das franquias sem depender de cobranças manuais e planilhas paradas.',
+      solution: 'Desenvolvimento em React e Firebase de uma plataforma gamificada de gestão comercial: login segmentado (franqueado e franqueadora), Jornada Comercial Gamificada, metas por fase, métricas por blocos operacionais e guia de decisão (problema → diagnóstico → ação → XP) para evoluir o nível de cada gestor.',
+      result: 'Engajamento contínuo dos gestores das unidades, visibilidade clara de relatórios e performance para a matriz e padronização da rotina comercial em toda a rede.',
+      stack: ['React', 'Firebase'],
+      collections: [
+        {
+          id: 'gallery',
+          label: 'Telas do Sistema (5)',
+          type: 'crm',
+          items: [
+            {
+              label: '1. Tela de Login · Franqueado e Matriz',
+              src: 'assets/cases/dm2-game-1-login.jpg',
+              alt: 'Tela de login do DM2 Auto Gestão Gamificado para franqueados e franqueadora'
+            },
+            {
+              label: '2. Tela Inicial · Jornada Gamificada',
+              src: 'assets/cases/dm2-game-2-jornada.jpg',
+              alt: 'Dashboard inicial da Jornada Comercial Gamificada com nível, XP e pilares'
+            },
+            {
+              label: '3. Metas da Fase & Evolução',
+              src: 'assets/cases/dm2-game-3-metas.jpg',
+              alt: 'Tela de metas da fase ativa para evolução dos gestores das unidades'
+            },
+            {
+              label: '4. Métricas & Relatórios da Operação',
+              src: 'assets/cases/dm2-game-4-metricas.jpg',
+              alt: 'Painel de métricas por blocos e indicadores de desempenho da franquia'
+            },
+            {
+              label: '5. Guia de Decisão & Ações com XP',
+              src: 'assets/cases/dm2-game-5-acoes.jpg',
+              alt: 'Guia prático de problema, diagnóstico, ação recomendada e ganho de XP'
+            }
+          ]
+        },
+        {
+          id: 'video',
+          label: 'Vídeo de Navegação',
+          type: 'video',
+          videoSrc: 'assets/cases/dm2-game-nav.mp4',
+          poster: 'assets/cases/dm2-game-1-login.jpg',
+          caption: 'Navegação completa: Login → Jornada → Metas → Métricas → Ações'
+        }
+      ]
+    },
+    dm2dre: {
+      impact: 'Experiência Comercial & BI · Expansão de Franquias',
+      title: 'Doutor DM2 — DRE Franqueado',
+      pain: 'Durante a apresentação comercial para novos investidores, o analista de franquias dependia de planilhas estáticas de Excel para demonstrar faturamento, custos e payback — tornando a reunião técnica menos visual e menos persuasiva.',
+      solution: 'Plataforma interativa em React, Firebase e BI criada especialmente para o analista de franquias: acesso autenticado, Visão Executiva com trajetória financeira e payback, Simulador de cenários (conservador, inicial e otimista), tabela completa de PRE/DRE mensal e detalhamento visual do Investimento Inicial.',
+      result: 'Reuniões comerciais muito mais transparentes e persuasivas, clareza imediata sobre potencial de retorno do investimento e uma experiência de compra de franquia muito superior.',
+      stack: ['React', 'Firebase', 'BI'],
+      collections: [
+        {
+          id: 'gallery',
+          label: 'Telas do Sistema (5)',
+          type: 'crm',
+          items: [
+            {
+              label: '1. Tela de Login · Acesso Analista',
+              src: 'assets/cases/dm2-dre-1-login.jpg',
+              alt: 'Tela de login do DM2 DRE Franqueado com autenticação corporativa'
+            },
+            {
+              label: '2. Tela Inicial · Visão Executiva & Payback',
+              src: 'assets/cases/dm2-dre-2-executiva.jpg',
+              alt: 'Dashboard executivo com investimento, faturamento, resultado, payback e trajetória financeira'
+            },
+            {
+              label: '3. Simulador de Cenários Financeiros',
+              src: 'assets/cases/dm2-dre-3-simulador.jpg',
+              alt: 'Simulador interativo de premissas, despesas e retorno acumulado'
+            },
+            {
+              label: '4. PRE / DRE Mensal Detalhado',
+              src: 'assets/cases/dm2-dre-4-pre.jpg',
+              alt: 'Tabela analítica de Previsão de Resultados (PRE/DRE) com filtros e categorias'
+            },
+            {
+              label: '5. Composição do Investimento Inicial',
+              src: 'assets/cases/dm2-dre-5-investimento.jpg',
+              alt: 'Gráfico e detalhamento do investimento inicial para Capital e Interior'
+            }
+          ]
+        },
+        {
+          id: 'video',
+          label: 'Vídeo de Navegação',
+          type: 'video',
+          videoSrc: 'assets/cases/dm2-dre-nav.mp4',
+          poster: 'assets/cases/dm2-dre-1-login.jpg',
+          caption: 'Navegação completa: Login → Visão Executiva → Simulador → PRE/DRE → Investimento'
+        }
+      ]
     },
     t3ck: {
       impact: 'Posicionamento Enterprise · Infraestrutura de E-commerce',
@@ -328,7 +420,9 @@
     TypeScript:
       '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="3" fill="#3178C6"/><path d="M6.4 11.4H12.2V13H10.2V18.8H8.4V13H6.4V11.4ZM13.2 16.7C13.7 17.1 14.5 17.4 15.3 17.4C16.1 17.4 16.5 17.1 16.5 16.6C16.5 16.1 16.1 15.8 15 15.5C13.6 15.1 12.9 14.4 12.9 13.3C12.9 12.1 13.9 11.2 15.6 11.2C16.6 11.2 17.4 11.5 18 11.9L17.3 13.3C16.8 13 16.2 12.7 15.5 12.7C14.8 12.7 14.5 13 14.5 13.4C14.5 13.9 14.9 14.1 16 14.4C17.5 14.9 18.2 15.5 18.2 16.6C18.2 17.9 17.1 18.9 15.2 18.9C14.1 18.9 13.1 18.6 12.5 18.1L13.2 16.7Z" fill="#FFFFFF"/></svg>',
     Firebase:
-      '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5.4 17.8L7.9 3.6C8 3 8.8 2.9 9.1 3.4L11.8 8.5L5.4 17.8Z" fill="#FFA000"/><path d="M5.4 17.8L14.9 8.7L13.2 5.6C12.9 5.1 12.2 5.1 11.9 5.6L5.4 17.8Z" fill="#F57C00"/><path d="M18.8 17.8L16.8 7.5C16.7 7 16.1 6.8 15.7 7.2L5.4 17.8L11.4 21.1C11.8 21.3 12.3 21.3 12.7 21.1L18.8 17.8Z" fill="#FFCA28"/></svg>'
+      '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5.4 17.8L7.9 3.6C8 3 8.8 2.9 9.1 3.4L11.8 8.5L5.4 17.8Z" fill="#FFA000"/><path d="M5.4 17.8L14.9 8.7L13.2 5.6C12.9 5.1 12.2 5.1 11.9 5.6L5.4 17.8Z" fill="#F57C00"/><path d="M18.8 17.8L16.8 7.5C16.7 7 16.1 6.8 15.7 7.2L5.4 17.8L11.4 21.1C11.8 21.3 12.3 21.3 12.7 21.1L18.8 17.8Z" fill="#FFCA28"/></svg>',
+    BI:
+      '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="13" width="4.2" height="8" rx="1.2" fill="#F2C811"/><rect x="9.9" y="8.5" width="4.2" height="12.5" rx="1.2" fill="#E8A900"/><rect x="16.8" y="3" width="4.2" height="18" rx="1.2" fill="#C87D00"/></svg>'
   };
 
   function openCaseModal(key) {
