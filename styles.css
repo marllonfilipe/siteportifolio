@@ -1721,7 +1721,6 @@ textarea {
    RESPONSIVE
    ========================================================================== */
 @media (max-width: 1024px) {
-  .hero-grid,
   .contact-grid {
     grid-template-columns: 1fr;
     gap: 40px;
@@ -1732,12 +1731,10 @@ textarea {
   .process-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-}
 
-@media (max-width: 900px) {
   .hero {
     display: block;
-    padding: 0 0 52px;
+    padding: 0 0 56px;
     min-height: auto;
     background-image: none;
     background-color: var(--bg-blue);
@@ -1747,7 +1744,7 @@ textarea {
     display: block;
     position: relative;
     width: 100%;
-    height: 220px;
+    height: 310px;
     overflow: hidden;
     background-color: var(--bg-blue);
   }
@@ -1756,7 +1753,7 @@ textarea {
     content: '';
     position: absolute;
     inset: 0;
-    background: linear-gradient(180deg, rgba(11, 31, 58, 0.05) 55%, #0B1F3A 100%);
+    background: linear-gradient(180deg, rgba(11, 31, 58, 0.04) 58%, #0B1F3A 100%);
     pointer-events: none;
   }
 
@@ -1764,8 +1761,36 @@ textarea {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: 78% 16%;
+    object-position: center 14%;
     display: block;
+  }
+
+  .hero-grid {
+    max-width: 680px;
+    margin: 0 auto;
+    padding-top: 18px;
+  }
+
+  .hero-title {
+    font-size: clamp(1.55rem, 4.4vw, 2.05rem);
+    line-height: 1.2;
+    margin-bottom: 14px;
+  }
+
+  .hero-subtitle {
+    max-width: 100%;
+    font-size: 0.95rem;
+    margin-bottom: 22px;
+  }
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 68px 0;
+  }
+
+  .hero-mobile-media {
+    height: 250px;
   }
 
   .hero-grid {
@@ -1774,21 +1799,7 @@ textarea {
   }
 
   .hero-title {
-    font-size: clamp(1.48rem, 5.6vw, 1.85rem);
-    line-height: 1.2;
-    margin-bottom: 14px;
-  }
-
-  .hero-subtitle {
-    max-width: 100%;
-    font-size: 0.93rem;
-    margin-bottom: 22px;
-  }
-}
-
-@media (max-width: 768px) {
-  .section {
-    padding: 68px 0;
+    font-size: clamp(1.45rem, 5.4vw, 1.82rem);
   }
 
   .nav-links,
