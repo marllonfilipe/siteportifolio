@@ -73,14 +73,6 @@
       solution: 'Desenvolvimento do aplicativo mobile em Flutter integrado à nuvem em tempo real, oferecendo fluidez tanto para o cliente quanto para a equipe de gestão.',
       result: 'Maior engajamento dos clientes, redução de atrito no atendimento e operação mais ágil e centralizada.',
       stack: ['Flutter', 'Firebase', 'App Mobile', 'Experiência do Cliente']
-    },
-    fitagenda: {
-      impact: 'Atendimento 3x mais ágil no dia a dia',
-      title: 'FitAgenda — Gestão Comercial & Experiência de Agendamento',
-      pain: 'Agendamentos descentralizados causavam conflitos de horário, demora no retorno ao cliente e perda de faturamento por falta de organização.',
-      solution: 'Plataforma web responsiva com fluxo intuitivo de agendamento e atualização instantânea em nuvem para equipe e clientes finais.',
-      result: 'Redução drástica de horários ociosos, atendimento mais fluido e percepção muito mais profissional pelo cliente final.',
-      stack: ['React', 'Firebase', 'Tempo Real', 'Experiência do Cliente']
     }
   };
 
