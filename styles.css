@@ -7,34 +7,34 @@
   /* Corporate White & Ice Surfaces */
   --bg-page: #FFFFFF;
   --bg-surface: #FFFFFF;
-  --bg-subtle: #F4F7FB;
+  --bg-subtle: #F2F7FF;
 
-  /* Corporate Blue Surfaces */
-  --bg-blue: #0B1F3A;
-  --bg-blue-elevated: #122C4F;
-  --bg-blue-deep: #071426;
+  /* Corporate Tech & Innovation Blue Surfaces */
+  --bg-blue: #124FA3;
+  --bg-blue-elevated: #1A60BD;
+  --bg-blue-deep: #0D3B7A;
 
   /* Ink / Text */
-  --ink-primary: #0B1F3A;
-  --ink-secondary: #3B4D66;
+  --ink-primary: #0F2E5A;
+  --ink-secondary: #3B5270;
   --ink-muted: #64748B;
   --ink-on-blue: #FFFFFF;
-  --ink-on-blue-muted: #C7D6EA;
+  --ink-on-blue-muted: #E0EEFF;
 
-  /* Corporate Blue Accents */
-  --accent: #1D4ED8;
-  --accent-hover: #1E40AF;
-  --accent-light: #60A5FA;
-  --accent-soft: #EFF6FF;
+  /* Corporate Innovation Blue Accents */
+  --accent: #2563EB;
+  --accent-hover: #1D4ED8;
+  --accent-light: #7DD3FC;
+  --accent-soft: #EBF3FF;
   --accent-warm: #D97706;
 
   /* Borders & Shadows */
-  --border-light: #E2E8F0;
-  --border-strong: #CBD5E1;
-  --border-on-blue: rgba(255, 255, 255, 0.14);
-  --shadow-sm: 0 1px 2px rgba(11, 31, 58, 0.05);
-  --shadow-md: 0 14px 32px -12px rgba(11, 31, 58, 0.12), 0 2px 6px rgba(11, 31, 58, 0.04);
-  --shadow-lg: 0 24px 56px -16px rgba(7, 20, 38, 0.28);
+  --border-light: #DCE7F5;
+  --border-strong: #C2D4EC;
+  --border-on-blue: rgba(255, 255, 255, 0.18);
+  --shadow-sm: 0 1px 2px rgba(15, 46, 90, 0.05);
+  --shadow-md: 0 14px 32px -12px rgba(18, 79, 163, 0.14), 0 2px 6px rgba(18, 79, 163, 0.04);
+  --shadow-lg: 0 24px 56px -16px rgba(13, 59, 122, 0.24);
 
   /* Typography */
   --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -379,10 +379,10 @@ textarea {
   background-image:
     linear-gradient(
       90deg,
-      rgba(11, 31, 58, 0.96) 0%,
-      rgba(11, 31, 58, 0.88) 38%,
-      rgba(11, 31, 58, 0.14) 56%,
-      rgba(11, 31, 58, 0.02) 100%
+      rgba(18, 79, 163, 0.92) 0%,
+      rgba(18, 79, 163, 0.80) 36%,
+      rgba(18, 79, 163, 0.12) 55%,
+      rgba(18, 79, 163, 0.00) 100%
     ),
     url('assets/hero-marllon.jpg');
   background-size: cover;
@@ -1753,7 +1753,7 @@ textarea {
     content: '';
     position: absolute;
     inset: 0;
-    background: linear-gradient(180deg, rgba(11, 31, 58, 0.04) 58%, #0B1F3A 100%);
+    background: linear-gradient(180deg, rgba(18, 79, 163, 0.04) 58%, #124FA3 100%);
     pointer-events: none;
   }
 

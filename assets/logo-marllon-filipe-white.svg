@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 268 48" fill="none" role="img" aria-label="Marllon Filipe — Soluções e Projetos">
   <defs>
     <linearGradient id="mf-bg-dark" x1="0" y1="0" x2="44" y2="44" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#122C4F" />
-      <stop offset="100%" stop-color="#1D4ED8" />
+      <stop offset="0%" stop-color="#1A60BD" />
+      <stop offset="100%" stop-color="#2563EB" />
     </linearGradient>
     <linearGradient id="mf-accent-dark" x1="22" y1="10" x2="36" y2="34" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#93C5FD" />
