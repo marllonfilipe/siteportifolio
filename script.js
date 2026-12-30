@@ -112,9 +112,14 @@
       collections: [
         {
           id: 'gallery',
-          label: 'Telas do Site (5)',
+          label: 'Telas do Site (6)',
           type: 'crm',
           items: [
+            {
+              label: 'Hero · Operação Comercial',
+              src: 'assets/cases/vant-0-hero.jpg',
+              alt: 'Hero do site V4NT apresentando tecnologia para operações comerciais'
+            },
             {
               label: 'Soluções Comerciais (#solucoes)',
               src: 'assets/cases/vant-1-solucoes.jpg',
@@ -147,8 +152,8 @@
           label: 'Vídeo de Navegação',
           type: 'video',
           videoSrc: 'assets/cases/vant-nav.mp4',
-          poster: 'assets/cases/vant-1-solucoes.jpg',
-          caption: 'Navegação pelo site V4NT a partir da seção Soluções'
+          poster: 'assets/cases/vant-0-hero.jpg',
+          caption: 'Gravação real de navegação pelo site V4NT'
         }
       ]
     },
