@@ -433,29 +433,65 @@ textarea {
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
-  margin-bottom: 24px;
+  margin-bottom: 0;
 }
 
-.hero-trust {
+/* Fita de Confiança (Fixa no Desktop · Scroll Infinito no Mobile) */
+.trust-ribbon {
+  background-color: var(--accent-soft);
+  border-bottom: 1px solid var(--border-light);
+  padding: 15px 0;
+  overflow: hidden;
+}
+
+.trust-ribbon-viewport {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.trust-ribbon-track {
   display: flex;
-  flex-wrap: wrap;
-  gap: 8px 18px;
-  padding-top: 18px;
-  border-top: 1px solid var(--border-on-blue);
-  font-size: 0.82rem;
-  color: var(--ink-on-blue-muted);
-  font-weight: 500;
+  align-items: center;
+  justify-content: center;
 }
 
-.hero-trust span {
+.trust-ribbon-group {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px 28px;
+}
+
+.trust-ribbon-group--dup {
+  display: none;
+}
+
+.trust-ribbon-item {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
+  gap: 8px;
+  font-family: var(--font-display);
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--ink-primary);
+  white-space: nowrap;
 }
 
-.hero-trust svg {
-  color: #60A5FA;
+.trust-ribbon-item svg {
+  color: var(--accent);
   flex-shrink: 0;
+}
+
+.trust-ribbon-sep {
+  color: var(--border-strong);
+  font-weight: 700;
+}
+
+.trust-ribbon-sep--end {
+  display: none;
 }
 
 /* Executive Visual Card on Hero Right */
@@ -1942,5 +1978,37 @@ textarea {
     padding: 11px 16px 11px 13px;
     font-size: 0.82rem;
     gap: 8px;
+  }
+
+  .trust-ribbon-viewport {
+    max-width: 100%;
+    padding: 0;
+    overflow: hidden;
+    mask-image: linear-gradient(to right, transparent 0%, #000 8%, #000 92%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 8%, #000 92%, transparent 100%);
+  }
+
+  .trust-ribbon-track {
+    justify-content: flex-start;
+    width: max-content;
+    animation: marquee-scroll 18s linear infinite;
+  }
+
+  .trust-ribbon-group {
+    flex-wrap: nowrap;
+    gap: 20px;
+    padding-right: 20px;
+  }
+
+  .trust-ribbon-group--dup {
+    display: flex;
+  }
+
+  .trust-ribbon-sep--end {
+    display: inline;
+  }
+
+  .trust-ribbon-item {
+    font-size: 0.84rem;
   }
 }
