@@ -1570,6 +1570,34 @@ textarea {
   position: relative;
   max-height: 90vh;
   overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(37, 99, 235, 0.32) transparent;
+}
+
+.modal-dialog::-webkit-scrollbar {
+  width: 6px;
+}
+
+.modal-dialog::-webkit-scrollbar-track {
+  background: transparent;
+  margin: 14px 0;
+}
+
+.modal-dialog::-webkit-scrollbar-thumb {
+  background-color: rgba(37, 99, 235, 0.26);
+  border-radius: 999px;
+}
+
+.modal-dialog::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(37, 99, 235, 0.52);
+}
+
+.modal-dialog .btn {
+  white-space: normal;
+  text-align: center;
+  line-height: 1.35;
 }
 
 .modal-solution-bar {
@@ -2060,5 +2088,81 @@ textarea {
 
   .trust-ribbon-item {
     font-size: 0.84rem;
+  }
+
+  .modal-backdrop {
+    padding: 12px;
+  }
+
+  .modal-dialog {
+    padding: 22px 18px 24px;
+    max-height: 92vh;
+    border-radius: 14px;
+  }
+
+  .modal-close {
+    top: 14px;
+    right: 14px;
+    width: 34px;
+    height: 34px;
+  }
+
+  .modal-dialog h3 {
+    font-size: 1.22rem;
+    line-height: 1.25;
+    padding-right: 38px;
+    margin-bottom: 12px;
+  }
+
+  .modal-solution-bar {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .modal-solution-btn {
+    flex: 1 1 auto;
+    width: 100%;
+    padding: 11px 14px;
+    font-size: 0.85rem;
+    line-height: 1.3;
+    white-space: normal;
+  }
+
+  .modal-mode-bar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .modal-mode-toggle {
+    display: flex;
+    width: 100%;
+  }
+
+  .modal-mode-btn {
+    flex: 1 1 0;
+    padding: 9px 10px;
+    font-size: 0.8rem;
+    line-height: 1.25;
+    text-align: center;
+    white-space: normal;
+  }
+
+  .modal-live-link {
+    justify-content: center;
+    width: 100%;
+    padding: 9px 12px;
+    background-color: var(--accent-soft);
+    border-radius: 8px;
+    text-align: center;
+  }
+
+  .modal-slide-media {
+    height: 220px;
+  }
+
+  .modal-dialog .btn--full {
+    padding: 13px 16px;
+    font-size: 0.9rem;
   }
 }
