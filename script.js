@@ -257,6 +257,62 @@
         }
       ]
     },
+    fisiologia: {
+      impact: 'Vitrine Digital de Imersão · Captação Interativa via Quiz',
+      title: 'Fisiologia & Negócios — Site da Imersão F&N & Captação de Leads',
+      liveUrl: 'https://protocolo-de-sucesso.vercel.app/',
+      pain: 'A imersão presencial precisava de uma página capaz de posicionar o evento com alta autoridade para profissionais de saúde e, ao mesmo tempo, engajar e qualificar visitantes antes do checkout — indo além de um formulário frio tradicional.',
+      solution: 'Desenvolvimento em React e Firebase de uma vitrine digital completa de alta conversão para a Imersão F&N, unindo apresentação estratégica (hero, público-alvo, pilares/módulos, autoridade e depoimentos) a um quiz interativo de diagnóstico profissional que gera análise personalizada e capta leads qualificados direto na base em tempo real.',
+      result: 'Experiência comercial envolvente desde o primeiro clique, captação interativa de leads muito mais qualificados pelo quiz e jornada fluida até a oferta de ingressos e contato via WhatsApp.',
+      stack: ['React', 'Firebase'],
+      collections: [
+        {
+          id: 'gallery',
+          label: 'Telas do Site (6)',
+          type: 'crm',
+          items: [
+            {
+              label: 'Hero · Imersão Fisiologia & Negócios',
+              src: 'assets/cases/fn-1-hero.jpg',
+              alt: 'Hero do site Imersão Fisiologia & Negócios'
+            },
+            {
+              label: 'Para Quem É a Imersão',
+              src: 'assets/cases/fn-2-para-quem-e.jpg',
+              alt: 'Seção Para Quem É do site Imersão Fisiologia & Negócios'
+            },
+            {
+              label: 'Pilares & Módulos da Imersão',
+              src: 'assets/cases/fn-3-pilares.jpg',
+              alt: 'Pilares e módulos do evento Imersão Fisiologia & Negócios'
+            },
+            {
+              label: 'Sobre a Mentora & Depoimentos',
+              src: 'assets/cases/fn-4-sobre.jpg',
+              alt: 'Seção sobre a mentora e depoimentos na Imersão Fisiologia & Negócios'
+            },
+            {
+              label: 'Quiz Interativo & Captação de Leads',
+              src: 'assets/cases/fn-5-quiz.jpg',
+              alt: 'Quiz interativo de diagnóstico profissional para captação de leads'
+            },
+            {
+              label: 'Oferta & Ingressos',
+              src: 'assets/cases/fn-6-oferta.jpg',
+              alt: 'Seção de oferta e ingressos da Imersão Fisiologia & Negócios'
+            }
+          ]
+        },
+        {
+          id: 'video',
+          label: 'Vídeo de Navegação',
+          type: 'video',
+          videoSrc: 'assets/cases/fn-nav.mp4',
+          poster: 'assets/cases/fn-1-hero.jpg',
+          caption: 'Navegação pelas 6 telas da Imersão Fisiologia & Negócios: Hero → Para Quem É → Pilares → Sobre → Quiz Interativo → Oferta'
+        }
+      ]
+    },
     simclube: {
       impact: 'CRM Web + App Mobile 100% integrados',
       title: 'Sim Clube — CRM Comercial, Parceiros & App de Benefícios',
