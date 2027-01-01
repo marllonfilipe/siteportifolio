@@ -309,7 +309,7 @@
           type: 'video',
           videoSrc: 'assets/cases/fn-nav.mp4',
           poster: 'assets/cases/fn-1-hero.jpg',
-          caption: 'Navegação pelas 6 telas da Imersão Fisiologia & Negócios: Hero → Para Quem É → Pilares → Sobre → Quiz Interativo → Oferta'
+          caption: 'Gravação real de navegação pelo site e quiz interativo da Imersão Fisiologia & Negócios'
         }
       ]
     },
