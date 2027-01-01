@@ -1824,24 +1824,13 @@ textarea {
   background-color: var(--border-light);
 }
 
-.modal-impact {
-  font-family: var(--font-mono);
-  font-size: 0.78rem;
-  font-weight: 600;
-  color: var(--accent);
-  background-color: var(--accent-soft);
-  display: inline-block;
-  padding: 5px 10px;
-  border-radius: 4px;
-  margin-bottom: 12px;
-}
-
 .modal-dialog h3 {
   font-family: var(--font-display);
   font-size: 1.55rem;
   font-weight: 700;
   letter-spacing: -0.025em;
   margin-bottom: 16px;
+  padding-right: 40px;
 }
 
 .modal-block {

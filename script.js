@@ -391,7 +391,6 @@
 
   const modal = document.getElementById('case-modal');
   const modalCloseBtn = document.getElementById('modal-close-btn');
-  const modalImpact = document.getElementById('modal-impact');
   const modalTitle = document.getElementById('modal-title');
   const modalGallery = document.getElementById('modal-gallery');
   const modalPain = document.getElementById('modal-pain');
@@ -492,7 +491,6 @@
   const modalSolutionBar = document.getElementById('modal-solution-bar');
 
   function renderModalContent(item) {
-    modalImpact.textContent = item.impact;
     modalTitle.textContent = item.title;
     modalPain.textContent = item.pain;
     modalSolution.textContent = item.solution;
